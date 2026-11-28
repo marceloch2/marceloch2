@@ -41,6 +41,32 @@ const marcelo = {
 | 🖥️ **Local LLM tinkering** | Running and benchmarking open models at home | llama.cpp · Ollama · text-generation-webui |
 | 🐋 **Reading the giants** | Studying frontier open-weight architectures | DeepSeek-V3 (MoE / MLA) |
 
+### 🗄️ Model zoo
+
+```console
+marcelo@haarlem:~$ ollama list
+NAME                     SIZE      WHERE IT RUNS        WHY
+qwen3:0.6b               ~0.5 GB   📱 phone (ExecuTorch) captions, hints, rewriting
+llama3.2:1b              ~1.3 GB   📱 phone / 💻 laptop   small-model baselines
+small vision LM          ~1-2 GB   📱 phone              reading handwriting & whiteboards
+sdxs-512                 ~1 GB     📱 phone              images without a GPU server
+deepseek-v3              671B MoE  📖 paper + code       learning MoE & MLA
+
+marcelo@haarlem:~$ curl api.openai.com
+curl: (7) not needed — inference is local ✔
+```
+
+### 📈 Currently leveling up
+
+```text
+On-device inference (ExecuTorch)   ████████████████░░░░  80%
+Quantization (GGUF · AWQ · int4)   ██████████████░░░░░░  70%
+Small LMs: prompting & eval        █████████████░░░░░░░  65%
+On-device diffusion                ██████████░░░░░░░░░░  50%
+RAG & local embeddings             █████████░░░░░░░░░░░  45%
+Mixture-of-Experts internals       ██████░░░░░░░░░░░░░░  30%
+```
+
 ## 🚀 Shipped
 
 <table>
@@ -94,6 +120,14 @@ Desktop app. Installers in [`homecut-releases`](https://github.com/marceloch2/ho
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marceloch2&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 
 <img src="https://streak-stats.demolab.com?user=marceloch2&theme=tokyonight&hide_border=true&background=0d1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marceloch2/marceloch2/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marceloch2/marceloch2/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/marceloch2/marceloch2/output/github-snake-dark.svg" width="100%" />
+</picture>
 
 </div>
 
