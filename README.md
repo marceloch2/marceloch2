@@ -112,16 +112,7 @@ Desktop app. Installers in [`homecut-releases`](https://github.com/marceloch2/ho
 <img src="https://img.shields.io/badge/AWS_Amplify-FF9900?style=flat-square&logo=awsamplify&logoColor=white" />
 <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
 
-## 📡 Telemetry
-
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=marceloch2&count_private=true&show_icons=true&hide=issues&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marceloch2&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-
-<img src="https://streak-stats.demolab.com?user=marceloch2&theme=tokyonight&hide_border=true&background=0d1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" />
-
-<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marceloch2/marceloch2/output/github-snake-dark.svg" />
