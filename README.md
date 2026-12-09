@@ -1,23 +1,14 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f3460,100:00d4ff&height=200&section=header&text=Marcelo%20Carneiro&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=On-device%20AI%20%E2%80%A2%20Mobile%20%E2%80%A2%20Desktop%20%E2%80%A2%20Full-stack&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+<a href="https://github.com/marceloch2"><img src="assets/hero.svg" alt="Marcelo Carneiro: on-device AI, mobile, desktop, full-stack" width="100%" /></a>
 
-<div align="center">
+<p>
+<a href="https://stackoverflow.com/users/story/3878574"><img src="https://img.shields.io/badge/STACK_OVERFLOW-000?style=for-the-badge&logo=stackoverflow&logoColor=ff3d00" /></a>
+<img src="https://img.shields.io/badge/LOCAL_AI-STUDYING-6dffb3?style=for-the-badge&labelColor=000" />
+<img src="https://komarev.com/ghpvc/?username=marceloch2&style=for-the-badge&color=ff3d00&label=VISITORS" />
+</p>
 
-<a href="https://github.com/marceloch2">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=640&lines=%24+ollama+run+curiosity;Running+LLMs+on+phones%2C+not+servers;No+API+keys.+No+cloud.+No+data+leaving+the+device.;Programmers%2C+as+other+mammals%2C+like+to+hunt+at+night+%F0%9F%A6%89" alt="typing" />
-</a>
+<a href="https://marceloch2.github.io/local-ai-chat/"><img src="assets/chat.svg" alt="Chat with my local AI: Qwen3-0.6B running in your browser. Click to open." width="100%" /></a>
 
-<br/>
-
-<img src="https://img.shields.io/badge/📍_Haarlem,_NL-0d1117?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🧠_Local_AI-studying-00d4ff?style=for-the-badge&labelColor=0d1117" />
-<a href="https://stackoverflow.com/users/story/3878574"><img src="https://img.shields.io/badge/Stack_Overflow-0d1117?style=for-the-badge&logo=stackoverflow&logoColor=F58025" /></a>
-<img src="https://komarev.com/ghpvc/?username=marceloch2&style=for-the-badge&color=0f3460&label=VISITORS" />
-
-<br/><br/>
-
-<a href="https://marceloch2.github.io/local-ai-chat/"><img src="https://img.shields.io/badge/%E2%96%B6_Chat_with_my_local_AI-Qwen3_0.6B_in_your_browser-00d4ff?style=for-the-badge&labelColor=0f3460" alt="Chat with my local AI" /></a>
-
-</div>
+> **▶ [Talk to my local AI](https://marceloch2.github.io/local-ai-chat/)**: a real Qwen3-0.6B that downloads once and runs inside your browser tab. GitHub READMEs can't run code, so the box above is a preview; click it to chat.
 
 ---
 
@@ -32,7 +23,7 @@ const marcelo = {
 };
 ```
 
-## 🧪 Local AI Lab
+<img src="assets/h-lab.svg" alt="Local AI Lab" height="64" />
 
 > Everything runs on the device: no server, no API keys, no user text leaving the phone.
 
@@ -72,7 +63,7 @@ RAG & local embeddings             █████████░░░░░░
 Mixture-of-Experts internals       ██████░░░░░░░░░░░░░░  30%
 ```
 
-## 🚀 Shipped
+<img src="assets/h-shipped.svg" alt="Shipped" height="64" />
 
 <table>
 <tr>
@@ -91,33 +82,31 @@ Desktop app. Installers in [`homecut-releases`](https://github.com/marceloch2/ho
 </tr>
 </table>
 
-## 🛠️ Toolbox
+<img src="assets/h-toolbox.svg" alt="Toolbox" height="64" />
 
 **AI / ML**<br/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/ExecuTorch-0d1117?style=flat-square&logo=pytorch&logoColor=EE4C2C" />
-<img src="https://img.shields.io/badge/llama.cpp-0d1117?style=flat-square&logo=meta&logoColor=white" />
-<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/Pinecone-0d1117?style=flat-square&logo=pinecone&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+<img src="https://img.shields.io/badge/ExecuTorch-0d1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C" />
+<img src="https://img.shields.io/badge/llama.cpp-0d1117?style=for-the-badge&logo=meta&logoColor=white" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/Pinecone-0d1117?style=for-the-badge&logo=pinecone&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 
 **Mobile & Desktop**<br/>
-<img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-<img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" />
+<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+<img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" />
 
 **Web & Backend**<br/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Nx-143055?style=flat-square&logo=nx&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS_Amplify-FF9900?style=flat-square&logo=awsamplify&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-
-<div align="center">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Vue-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Nx-143055?style=for-the-badge&logo=nx&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS_Amplify-FF9900?style=for-the-badge&logo=awsamplify&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marceloch2/marceloch2/output/github-snake-dark.svg" />
@@ -125,6 +114,6 @@ Desktop app. Installers in [`homecut-releases`](https://github.com/marceloch2/ho
   <img alt="contribution snake" src="https://raw.githubusercontent.com/marceloch2/marceloch2/output/github-snake-dark.svg" width="100%" />
 </picture>
 
-</div>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:0f3460,100:0d1117&height=110&section=footer" width="100%" />
+<p align="center"><b>BUILT AT NIGHT IN HAARLEM 🦉 · IF IT CAN RUN LOCALLY, IT SHOULD RUN LOCALLY.</b></p>
