@@ -6,9 +6,9 @@
 <img src="https://komarev.com/ghpvc/?username=marceloch2&style=for-the-badge&color=ff3d00&label=VISITORS" />
 </p>
 
-<a href="https://marceloch2.github.io/local-ai-chat/"><img src="assets/chat.svg" alt="Chat with my local AI: Qwen3-0.6B running in your browser. Click to open." width="100%" /></a>
+<a href="https://marceloch2.github.io/local-ai-chat/"><img src="assets/chat.svg" alt="Talk to my local AI: chat, vision and voice running in your browser. Click to open." width="100%" /></a>
 
-> **▶ [Talk to my local AI](https://marceloch2.github.io/local-ai-chat/)**: a real Qwen3-0.6B that downloads once and runs inside your browser tab. GitHub READMEs can't run code, so the box above is a preview; click it to chat.
+> **▶ [Talk to my local AI](https://marceloch2.github.io/local-ai-chat/)**: pick a small model and it runs inside your browser tab. **Talk to it** 🎤 (Whisper turns your voice into text) and **it talks back** 🔊 (Kokoro in English, Piper in Dutch and Portuguese). It can also describe images. Nothing you type, say or show leaves the tab. GitHub READMEs can't run code, so the box above is a preview; click it to open.
 
 ---
 
@@ -29,7 +29,7 @@ const marcelo = {
 
 | Experiment | What it does | Stack |
 | --- | --- | --- |
-| 💬 **[local-ai-chat](https://marceloch2.github.io/local-ai-chat/)** | Qwen3-0.6B chatting 100% in your browser, weights hosted on GitHub Pages | wllama · WebAssembly · WebGPU |
+| 💬 **[local-ai-chat](https://marceloch2.github.io/local-ai-chat/)** | Chat, vision, speech-to-text and text-to-speech, 100% in your browser | wllama · Transformers.js · Whisper · Kokoro · Piper |
 | 🧠 **On-device AI core** | Reusable engine for offline AI apps: model tiers, task pipelines, prompts | React Native · ExecuTorch · TypeScript |
 | ✍️ **Small LMs on phones** | Qwen 3 0.6B writing text entirely on the handset | ExecuTorch · Qwen |
 | 🎨 **Pocket diffusion** | SDXS-512 image generation without a GPU server | SDXS · CLIP |
@@ -46,6 +46,8 @@ qwen3:0.6b               ~0.5 GB   📱 phone (ExecuTorch) captions, hints, rewr
 llama3.2:1b              ~1.3 GB   📱 phone / 💻 laptop   small-model baselines
 small vision LM          ~1-2 GB   📱 phone              reading handwriting & whiteboards
 sdxs-512                 ~1 GB     📱 phone              images without a GPU server
+whisper-base             ~77 MB    🌐 browser (ONNX)      hearing you: speech → text
+kokoro-82m               ~92 MB    🌐 browser (ONNX)      talking back: text → speech
 deepseek-v3              671B MoE  📖 paper + code       learning MoE & MLA
 
 marcelo@haarlem:~$ curl api.openai.com
