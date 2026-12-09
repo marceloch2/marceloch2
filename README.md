@@ -13,6 +13,10 @@
 <a href="https://stackoverflow.com/users/story/3878574"><img src="https://img.shields.io/badge/Stack_Overflow-0d1117?style=for-the-badge&logo=stackoverflow&logoColor=F58025" /></a>
 <img src="https://komarev.com/ghpvc/?username=marceloch2&style=for-the-badge&color=0f3460&label=VISITORS" />
 
+<br/><br/>
+
+<a href="https://marceloch2.github.io/local-ai-chat/"><img src="https://img.shields.io/badge/%E2%96%B6_Chat_with_my_local_AI-Qwen3_0.6B_in_your_browser-00d4ff?style=for-the-badge&labelColor=0f3460" alt="Chat with my local AI" /></a>
+
 </div>
 
 ---
@@ -34,6 +38,7 @@ const marcelo = {
 
 | Experiment | What it does | Stack |
 | --- | --- | --- |
+| 💬 **[local-ai-chat](https://marceloch2.github.io/local-ai-chat/)** | Qwen3-0.6B chatting 100% in your browser, weights hosted on GitHub Pages | wllama · WebAssembly · WebGPU |
 | 🧠 **On-device AI core** | Reusable engine for offline AI apps: model tiers, task pipelines, prompts | React Native · ExecuTorch · TypeScript |
 | ✍️ **Small LMs on phones** | Qwen 3 0.6B writing text entirely on the handset | ExecuTorch · Qwen |
 | 🎨 **Pocket diffusion** | SDXS-512 image generation without a GPU server | SDXS · CLIP |
